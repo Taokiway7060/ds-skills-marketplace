@@ -1,0 +1,7 @@
+{
+  "name": "double-shots-ai-prompting",
+  "version": "1.0.0",
+  "description": "Double Shots house prompting skills for Seedance 2.5 video, Nano Banana Pro character sheets, and Seedream 5.0 Pro location plates. Research current to 2026-08-27.",
+  "author": { "name": "Double Shots" },
+  "keywords": ["seedance", "nano-banana", "seedream", "higgsfield", "video", "image", "prompting", "character-sheet"]
+}
